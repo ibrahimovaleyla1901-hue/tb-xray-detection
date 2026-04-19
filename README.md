@@ -26,3 +26,15 @@ Upload a chest X-ray image and the model will predict:
 
 ## Disclaimer
 This model is for research purposes only and should not be used for medical diagnosis.
+
+## Tech Stack
+Python, PyTorch, Torchvision, Gradio, OpenCV
+
+## Results
+- Accuracy: 94%
+- ROC-AUC: 0.98
+
+## Run
+
+```bash
+python app.py
