@@ -1,0 +1,11 @@
+raw_datasets/
+split_dataset/
+final_dataset/
+
+*.pth
+.gradio/
+__pycache__/
+*.pyc
+
+.vscode/
+.ipynb_checkpoints/

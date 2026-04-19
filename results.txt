@@ -1,0 +1,16 @@
+Classification Report:
+              precision    recall  f1-score   support
+
+      NON_TB       0.95      0.94      0.94       187
+          TB       0.94      0.95      0.94       187
+
+    accuracy                           0.94       374
+   macro avg       0.94      0.94      0.94       374
+weighted avg       0.94      0.94      0.94       374
+
+
+Confusion Matrix:
+[[175  12]
+ [ 10 177]]
+
+ROC-AUC: 0.9828
